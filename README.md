@@ -1,8 +1,8 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:16a34a&height=170&section=header&text=Norhan%20Khaled&fontSize=54&fontColor=f8fafc&fontAlignY=38" width="100%" alt="Norhan Khaled header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:880d1e,100:16a34a&height=170&section=header&text=Norhan%20Khaled&fontSize=54&fontColor=f8fafc&fontAlignY=38" width="100%" alt="Norhan Khaled header" />
 
 ### Frontend Developer · Cloud & DevOps Learner
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=34D399&center=true&vCenter=true&width=520&lines=Building+with+React%2C+JS%2C+and+Tailwind;From+component+trees+to+deploy+pipelines;Learning+Cloud+%26+DevOps+step+by+step" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=880d1e&center=true&vCenter=true&width=520&lines=Building+with+React%2C+JS%2C+and+Tailwind;From+component+trees+to+deploy+pipelines;Learning+Cloud+%26+DevOps+step+by+step" alt="Typing SVG" />
 
 <br/>
 
@@ -53,6 +53,6 @@ Frontend developer with a Computer Science background, building responsive UIs i
 
 <sub>Open to frontend roles & collaborations — if a button feels 2px off, I already noticed.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:16a34a&height=90&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:880d1e,100:16a34a&height=90&section=footer" width="100%" alt="Footer wave" />
 
 </div>
