@@ -44,6 +44,24 @@ Computer Science student focused on building polished frontend experiences with 
 
 ---
 
+## 📊 GitHub Streak & Snake
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=norhanKhaled112&theme=tokyonight&hide_border=true&background=0f172a&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub Streak" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/norhanKhaled112/norhanKhaled112/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/norhanKhaled112/norhanKhaled112/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/norhanKhaled112/norhanKhaled112/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
 ## 🌱 Currently Exploring
 
 - ☁️ **Cloud Computing**: deploying and scaling real apps
