@@ -42,7 +42,7 @@ Frontend developer with a Computer Science background, building responsive UIs i
 
 <div align="center">
 
-<sub>Open to frontend roles & collaborations — if a button feels 2px off, I already noticed.</sub>
+<sub>Started with pixels, now curious about servers.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,100:1e293b&height=90&section=footer" width="100%" alt="Footer wave" />
 
